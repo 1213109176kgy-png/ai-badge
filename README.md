@@ -173,6 +173,6 @@
 ## 咨询和演示
 
 如果你想看真实系统演示、了解硬件方案、评估行业适配度，可以扫码联系。
-<img width="260" alt="image" src="https://github.com/user-attachments/assets/064ef95f-5474-4945-a32a-401522422e0a" />
+<img width="260" alt="微信联系人二维码" src="assets/wechat-contact-qr.jpg" />
 
 建议沟通时说明你的行业、门店数量、想做自用还是对外销售，这样能更快判断适合软件源码授权、全栈交付还是独占买断。
